@@ -18,4 +18,4 @@ export const MetaTags: React.FC<MetaTagsProps> = ({ data }) => {
       <meta name="twitter:description" content={data?.description} />
       </>
   );
-}; 
+};
