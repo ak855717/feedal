@@ -1,0 +1,15 @@
+---
+import { MetaTags } from "../components/MetaTags";
+import Layout from "../layouts/Layout.astro";
+import {BlogPage} from "../screens/blog/Blog";
+
+const seoData = {
+    title: "Feedal Blog – Insights on Feedback, AI & Growth",
+    description: "Explore expert tips, product updates, and thought leadership on feedback strategies, AI analytics, and user engagement—all from the team at Feedal.",
+};
+---
+<Layout>
+    <MetaTags slot="head" data={seoData} />
+
+    <BlogPage />
+</Layout>
