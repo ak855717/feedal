@@ -46,7 +46,7 @@ const socialImageURL = new URL('/images/preview.png', Astro.url);
 		</script>
 	</head>
 	<body>
-	<Navbar />
+	<Navbar client:visible />
 		<slot />
 	<Footer />
 	</body>

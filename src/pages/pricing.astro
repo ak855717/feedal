@@ -13,8 +13,8 @@ const seoData = {
 <Layout>
     <MetaTags slot="head" data={seoData} />
 
-    <Plan />
+    <Plan client:visible />
     {/* <PlanCompare /> */}
-    <FAQ />
-    <Cta />
+    <FAQ client:visible />
+    <Cta client:visible />
 </Layout>

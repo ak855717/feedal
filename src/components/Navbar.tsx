@@ -142,14 +142,15 @@ export const Navbar = () => {
           <div className="flex flex-col gap-4">
 
               <Button
+                  type="button"
                 variant="outline"
                 className="h-12 border-[#282828] text-[#282828] font-medium w-full sm:w-auto"
-              asChild={true}>
+              asChild>
                 <a href="/connect">
                 Book a Demo
                 </a>
               </Button>
-            <Button className="bg-[#5046e3] text-white font-medium rounded-lg w-full h-12"
+            <Button type="button" className="bg-[#5046e3] text-white font-medium rounded-lg w-full h-12"
             onClick={() => setIsEmailModalOpen(true)}>
               Start for Free
             </Button>

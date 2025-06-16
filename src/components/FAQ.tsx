@@ -44,6 +44,7 @@ const FAQ: React.FC = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   const toggleVisibility = (index: number) => {
+    console.log(`Toggling visibility for index: ${index}`);
     setOpenIndex(openIndex === index ? null : index);
   };
 
@@ -59,7 +60,7 @@ const FAQ: React.FC = () => {
             >
               <p className="font-semibold cursor-default">{item.question}</p>
               <span
-                class={`transition-transform duration-250 ease-in-out ${
+                className={`transition-transform duration-250 ease-in-out ${
                   openIndex === index ? "rotate-180" : ""
                 }`}
               >
@@ -67,7 +68,7 @@ const FAQ: React.FC = () => {
               </span>
             </div>
             <div
-              class={`overflow-hidden transition-all duration-250 ease-in-out border-b border-gray-300 ${
+              className={`overflow-hidden transition-all duration-250 ease-in-out border-b border-gray-300 ${
                 openIndex === index ? "max-h-[300px]" : "max-h-0"
               }`}
             >
