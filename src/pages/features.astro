@@ -1,0 +1,15 @@
+---
+import { MetaTags } from "../components/MetaTags";
+import Layout from "../layouts/Layout.astro";
+import FeatureGrid from "../screens/Features/FeatureGrid";
+
+const seoData = {
+    title: "Feedal Features – Smart Form Builder, AI Analysis & Integrations",
+    description: "Discover Feedal’s powerful features—generate feedback forms with AI, uncover instant insights, and streamline workflows with integrations like Slack, Teams, and HubSpot.",
+}
+---
+
+<Layout>
+    <MetaTags slot="head" data={seoData} />
+    <FeatureGrid />
+</Layout>

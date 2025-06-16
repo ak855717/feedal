@@ -1,0 +1,15 @@
+---
+import { MetaTags } from "../components/MetaTags";
+import Layout from "../layouts/Layout.astro";
+import {ConnectPage} from "../screens/connect/connect";
+
+const seoData = {
+    title: "Connect with Feedal – Book a Demo or Reach Out",
+    description: "Ready to elevate your feedback strategy? Book a live demo or contact the Feedal team to see how AI-powered forms and integrations can transform your approach.",
+}
+---
+<Layout>
+    <MetaTags slot="head" data={seoData} />
+
+    <ConnectPage />
+</Layout>

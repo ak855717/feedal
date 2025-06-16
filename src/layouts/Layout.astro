@@ -1,0 +1,60 @@
+---
+import "../styles/global.css";
+import { Navbar } from "../components/Navbar";
+
+// Example: Construct a canonical URL using your production domain
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+// Example: Construct a URL for SEO meta tags using your current domain
+const socialImageURL = new URL('/images/preview.png', Astro.url);
+---
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		// <meta name="generator" content={Astro.generator} />
+		<link rel="sitemap" href="/sitemap-index.xml" />
+
+		<link rel="canonical" href={canonicalURL} />
+
+		<slot name="head" />
+
+		<script is:inline id='pixel-script-poptin' src='https://cdn.popt.in/pixel.js?id=d24c6c8ab6a4a' async='true' />
+		<link rel="icon" type="image/x-icon" href="/public/brand/logo/short_blue.png">
+		<style>
+			@import url("https://fonts.googleapis.com/css?family=DM+Sans:500,400,600");
+		</style>
+		<script is:inline>
+			(function (w, d, s, l, i) {
+				w[l] = w[l] || []; w[l].push({
+					'gtm.start': new Date().getTime(), event: 'gtm.js'
+				}); var f = d.getElementsByTagName(s)[0],
+					j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+					'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+			})(window, document, 'script', 'dataLayer', 'GTM-PB5MMX6T');
+		</script>
+		<!-- End Google Tag Manager -->
+		<!-- Google tag (gtag.js) -->
+		<script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-G0FKPWG3HP" />
+		<script is:inline>
+			window.dataLayer = window.dataLayer || [];
+			function gtag() { dataLayer.push(arguments); }
+			gtag('js', new Date());
+			gtag('config', 'G-G0FKPWG3HP');
+		</script>
+	</head>
+	<body>
+	<Navbar />
+		<slot />
+	</body>
+</html>
+
+<style>
+	html,
+	body {
+		margin: 0;
+		width: 100%;
+		height: 100%;
+	}
+</style>

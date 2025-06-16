@@ -1,0 +1,279 @@
+
+/* Main container */
+.containe {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 5rem 1rem 0;
+  background: linear-gradient(rgb(112, 171, 248), rgb(200, 216, 237), rgb(255, 255, 255));
+}
+
+/* Main titles */
+.main-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+/* News section */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Set exactly 2 columns */
+  gap: 3rem;
+  /* Adjusted margin for better spacing */
+  margin: 0 6rem 3rem;
+}
+
+.news-card {
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.news-card:hover {
+  transform: scale(1.05);
+}
+
+.news-image {
+  position: relative;
+}
+
+.news-image img {
+  width: 100%;
+  height: 11rem;
+  object-fit: cover;
+}
+
+.image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  /* Optional background overlay for better readability */
+  color: white;
+  padding: 1rem;
+}
+
+.image-overlay h2 {
+  font-size: 1.3rem;
+  font-weight: 1000;
+  color: white;
+}
+
+.news-content {
+  padding: 1.5rem;
+}
+
+.news-content h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.news-content p {
+  color: #4b5563;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.date {
+  color: #6b7280;
+  font-size: 0.875rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.read-more {
+  color: #3b82f6;
+  display: inline-block;
+  margin-top: 1rem;
+  transition: color 0.2s;
+}
+
+.read-more:hover {
+  color: #2563eb;
+}
+
+/* Feedback section */
+.feedback-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Set exactly 3 columns */
+  gap: 2rem;
+  margin: 0 5rem 3rem ;
+}
+
+.feedback-card {
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.feedback-card:hover {
+  transform: scale(1.05);
+}
+
+.feedback-image {
+  position: relative;
+}
+
+.feedback-image img {
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+}
+
+.categories {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.category {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  color: white;
+  background-color: #3b82f6;
+}
+
+.category.inspiration {
+  background-color: #8b5cf6;
+}
+
+.category.news {
+  background-color: #10b981;
+}
+
+.category.learn {
+  background-color: #f59e0b;
+}
+
+.category.tech {
+  background-color: #6366f1;
+}
+
+.feedback-content {
+  padding: 1.5rem;
+}
+
+.feedback-content h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  min-height: 117px; /* Ensures all cards have the same height */
+}
+
+.feedback-content p {
+  color: #4b5563;
+  min-height: 180px;
+  font-size: 0.95rem;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.author img {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 9999px;
+  margin-right: 1rem;
+}
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.author-name {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.post-date {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+/* Pagination styles */
+/* Pagination styles */
+.pagination {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+  gap: 0.5rem;
+}
+
+.pagination a {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.pagination a:hover {
+  background-color: #f0f0f0;
+}
+
+.pagination .active a {
+  background-color: #0070f3;
+  color: white;
+  border-color: #0070f3;
+}
+
+.pagination .disabled a {
+  color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.pagination .break-me a {
+  cursor: default;
+}
+
+@media (max-width: 1024px) {
+  .news-grid,
+  .feedback-grid {
+    grid-template-columns: 1fr; /* Stacks in a single column on tablets/mobile */
+    margin: 0 2rem 3rem 2rem; /* Reduce margins */
+  }
+
+  .main-title{
+    padding-top: 70px;
+  }
+  .feedback-content h3{
+    min-height: auto;
+  }
+  .feedback-content p{
+    min-height: auto;
+  }
+}
+.feedback-card,
+.news-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.pagination a:focus {
+  /* outline: 2px solid #2563eb; */
+  outline-offset: 2px;
+}
+:root {
+  --primary-blue: #3b82f6;
+  --text-gray: #4b5563;
+  --card-bg: white;
+}

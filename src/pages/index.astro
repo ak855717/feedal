@@ -1,0 +1,17 @@
+---
+import { MetaTags } from "../components/MetaTags";
+import Layout from "../layouts/Layout.astro";
+import { MainFrame } from "../screens/MainFrame";
+
+const seoData = {
+    title: "Feedal – AI-Powered Feedback Forms & Instant Insights",
+    description: "Create smart feedback forms in seconds using AI or templates. Get real-time, AI-driven insights and integrate seamlessly with Slack, Teams, HubSpot, and more",
+    // image: "/images/og-image.png",
+    // url: "https://example.com",
+}
+
+---
+<Layout>
+    <MetaTags slot="head" data={seoData} />
+    <MainFrame />
+</Layout>
