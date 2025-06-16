@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
 import { Navbar } from "../components/Navbar";
+import {Footer} from "../components/Footer";
 
 // Example: Construct a canonical URL using your production domain
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
@@ -47,6 +48,7 @@ const socialImageURL = new URL('/images/preview.png', Astro.url);
 	<body>
 	<Navbar />
 		<slot />
+	<Footer />
 	</body>
 </html>
 

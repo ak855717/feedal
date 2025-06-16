@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import { useState } from "react";
 import EmailSubmit from "../components/EmailSubmit";
 
@@ -14,7 +13,7 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-6">
           {/* Logo Section - Centered on mobile */}
           <div className="col-span-1 md:col-span-2 lg:col-span-1 mb-4 lg:mb-0 flex flex-col items-center md:items-start">
-            <Link to="/" className="inline-block">
+            <a href="/" className="inline-block">
               <svg
                 className="w-32 sm:w-36 lg:w-40"
                 viewBox="0 0 974.14172 251.672"
@@ -59,7 +58,7 @@ export const Footer = () => {
                   id="path7"
                 />
               </svg>
-            </Link>
+            </a>
           </div>
 
           {/* Company Section */}
@@ -127,12 +126,12 @@ export const Footer = () => {
                 </button>
               </li>
               <li>
-                <Link
-                  to="/pricing"
+                <a
+                  href="/pricing"
                   className="text-gray-300 hover:text-white transition-colors duration-200 text-sm"
                 >
                   Pricing
-                </Link>
+                </a>
               </li>
               <li>
                 {/* <Link
@@ -156,28 +155,28 @@ export const Footer = () => {
             <h3 className="text-lg font-semibold mb-4 text-white">Legal</h3>
             <ul className="space-y-2">
               <li>
-                <Link
-                  to="/legal/terms"
+                <a
+                  href="/legal/terms"
                   className="text-gray-300 hover:text-white transition-colors duration-200 text-sm"
                 >
                   Terms of Use
-                </Link>
+                </a>
               </li>
               <li>
-                <Link
-                  to="/legal/privacy"
+                <a
+                  href="/legal/privacy"
                   className="text-gray-300 hover:text-white transition-colors duration-200 text-sm"
                 >
                   Privacy Policy
-                </Link>
+                </a>
               </li>
               <li>
-                <Link
-                  to="/legal/refund"
+                <a
+                  href="/legal/refund"
                   className="text-gray-300 hover:text-white transition-colors duration-200 text-sm"
                 >
                   Refund Policy
-                </Link>
+                </a>
               </li>
             </ul>
           </div>
