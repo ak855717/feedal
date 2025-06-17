@@ -27,7 +27,7 @@ export const StrategySection = (): JSX.Element => {
       title: "Gather Feedbacks",
       description: "Collect feedback from multiple channels automatically",
       link: "/Features",
-      imageSources: [{ src: "/1.svg", alt: "Icons design" }],
+      imageSources: [{ src: "/assets/img/1.svg", alt: "Icons design" }],
     },
     {
       id: 2,
@@ -35,14 +35,14 @@ export const StrategySection = (): JSX.Element => {
       description:
         "Our advanced AI model categorizes and analyzes feedback in real time",
       link: "/Features",
-      imageSources: [{ src: "/2.svg", alt: "Group" }],
+      imageSources: [{ src: "/assets/img/2.svg", alt: "Group" }],
     },
     {
       id: 3,
       title: "Generate Insights",
       description: "Get actionable insights and detailed analytics reports",
       link: "/Features",
-      imageSources: [{ src: "/3.svg", alt: "Group" }],
+      imageSources: [{ src: "/assets/img/3.svg", alt: "Group" }],
     },
   ];
 

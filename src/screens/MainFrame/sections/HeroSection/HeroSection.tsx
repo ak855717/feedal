@@ -9,12 +9,12 @@ const statsCards = [
   {
     value: "2X",
     description: "Leverage Customer Feedback",
-    icon: "/hr-group 1.png", // Assuming this is the correct path for the icon
+    icon: "/assets/img/hr-group 1.png", // Assuming this is the correct path for the icon
   },
   {
     value: "90%",
     description: "More Accurate Product Decisions",
-    icon: "/bullseye-arrow 1.png", // Assuming this is the correct path for the icon
+    icon: "/assets/img/bullseye-arrow 1.png", // Assuming this is the correct path for the icon
   },
 ];
 

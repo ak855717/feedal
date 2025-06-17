@@ -5,7 +5,7 @@ import { useState } from "react";
 
 
 
-export const CompleteSolutionsSection = (): JSX.Element => {
+export const CompleteSolutionsSection = () => {
 
   const [isEmailModalOpen, setIsEmailModalOpen] = useState(false);
 

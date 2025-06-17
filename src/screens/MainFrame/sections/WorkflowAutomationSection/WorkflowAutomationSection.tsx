@@ -6,26 +6,26 @@ const features = [
     title: "AI Performance Metrics",
     description:
       "Leverage cutting-edge AI to analyze over 30 critical data points for deeper insights into customer feedback",
-    image: "/8.svg",
+    image: "/assets/img/8.svg",
     imageAlt: "Pencil",
   },
   {
     title: "Data Processing Workflows",
     description:
       "Advanced AI algorithms process feedback through more than 30 checkpoints, including sentiment analysis, topic categorization, and trend detection.",
-    image: "/9.svg",
+    image: "/assets/img/9.svg",
     imageAlt: "Group",
   },
   {
     title: "Real-time Monitoring",
     description:
       "Monitor key performance metrics with real-time alerts for significant changes in customer",
-    image: "/10.svg",
+    image: "/assets/img/10.svg",
     imageAlt: "Group",
   },
 ];
 
-export const WorkflowAutomationSection = (): JSX.Element => {
+export const WorkflowAutomationSection = () => {
   return (
     <section className="flex flex-col w-full items-center gap-6 sm:gap-10 py-8 sm:py-16 px-4">
       <div className="flex flex-col items-center gap-6 sm:gap-10 w-full max-w-7xl">
@@ -69,7 +69,7 @@ export const WorkflowAutomationSection = (): JSX.Element => {
             <img
               className="w-full max-w-[320px] sm:max-w-[552px] h-auto"
               alt="Workflow Automation Illustration"
-              src="Frame 38.svg"
+              src="/assets/img/Frame 38.svg"
             />
           </div>
         </div>

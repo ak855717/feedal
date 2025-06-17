@@ -5,29 +5,29 @@ const benefitCards = [
     icon: "mission 1",
     text: "Boosts Customer Retention",
     variant: "#ffffff",
-    img: "/mission 1.png",
+    img: "/assets/img/mission 1.png",
   },
   {
     icon: "Feedback review",
     text: "Increases Customer Satisfaction",
     variant: "#fcfcfc",
-    img: "/feedback-review (1) 1.png",
+    img: "/assets/img/feedback-review (1) 1.png",
   },
   {
     icon: "Person arrow down to",
     text: "Reduce Customer Churn",
     variant: "#fcfcfc",
-    img: "/person-arrow-down-to-line 1.png",
+    img: "/assets/img/person-arrow-down-to-line 1.png",
   },
   {
     icon: "Magic wand",
     text: "Enhances Customer Experience",
     variant: "#ffffff",
-    img: "/magic-wand 1.png",
+    img: "/assets/img/magic-wand 1.png",
   },
 ];
 
-export const CustomerUnderstandingSection = (): JSX.Element => {
+export const CustomerUnderstandingSection = () => {
   return (
     <section className="flex flex-col lg:flex-row items-center lg:items-start gap-10 w-full px-4 sm:px-6 lg:pt-16 max-w-[1234px] mx-auto">
       {/* Illustration */}

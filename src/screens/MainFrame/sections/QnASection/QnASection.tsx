@@ -5,18 +5,18 @@ import { useState } from "react";
 
 
 const integrations = [
-  { name: "Zapier", description: "Share findings", iconSrc: "/Frame 52.svg", iconAlt: "Zapier icon" },
-  { name: "Google Analytics", description: "Share findings", iconSrc: "/Frame 53.svg", iconAlt: "Google Analytics icon" },
-  { name: "Amplitude", description: "Share findings", iconSrc: "/Frame 54.svg", iconAlt: "Amplitude icon" },
-  { name: "Hubspot", description: "Share findings", iconSrc: "/Frame 55.svg", iconAlt: "Hubspot icon" },
-  { name: "Mailchimp", description: "Share findings", iconSrc: "/Frame 56.svg", iconAlt: "Mailchimp icon" },
-  { name: "Slack", description: "Share findings", iconSrc: "/Frame 57.svg", iconAlt: "Slack icon" },
-  { name: "Dropbox", description: "Share findings", iconSrc: "/Frame 58.svg", iconAlt: "Dropbox icon" },
-  { name: "Trello", description: "Share findings", iconSrc: "/Frame 59.svg", iconAlt: "Trello icon" },
-  { name: "Google Drive", description: "Share findings", iconSrc: "/Frame 60.svg", iconAlt: "Google Drive icon" },
+  { name: "Zapier", description: "Share findings", iconSrc: "/assets/img/Frame 52.svg", iconAlt: "Zapier icon" },
+  { name: "Google Analytics", description: "Share findings", iconSrc: "/assets/img/Frame 53.svg", iconAlt: "Google Analytics icon" },
+  { name: "Amplitude", description: "Share findings", iconSrc: "/assets/img/Frame 54.svg", iconAlt: "Amplitude icon" },
+  { name: "Hubspot", description: "Share findings", iconSrc: "/assets/img/Frame 55.svg", iconAlt: "Hubspot icon" },
+  { name: "Mailchimp", description: "Share findings", iconSrc: "/assets/img/Frame 56.svg", iconAlt: "Mailchimp icon" },
+  { name: "Slack", description: "Share findings", iconSrc: "/assets/img/Frame 57.svg", iconAlt: "Slack icon" },
+  { name: "Dropbox", description: "Share findings", iconSrc: "/assets/img/Frame 58.svg", iconAlt: "Dropbox icon" },
+  { name: "Trello", description: "Share findings", iconSrc: "/assets/img/Frame 59.svg", iconAlt: "Trello icon" },
+  { name: "Google Drive", description: "Share findings", iconSrc: "/assets/img/Frame 60.svg", iconAlt: "Google Drive icon" },
 ];
 
-export const QnASection = (): JSX.Element => {
+export const QnASection = () => {
 
   const [isEmailModalOpen, setIsEmailModalOpen] = useState(false);
 

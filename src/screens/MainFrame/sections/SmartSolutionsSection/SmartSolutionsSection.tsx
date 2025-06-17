@@ -9,32 +9,32 @@ const features = [
     title: "Custom Templates",
     description:
       "Use pre-built templates or create custom analysis scripts tailored to your specific business needs",
-    imageSrc: "/4.svg",
+    imageSrc: "/assets/img/4.svg",
   },
   {
     id: 2,
     title: "Real-Time Monitoring",
     description:
       "Track customer sentiment and feedback trends continuously with automated alerts and notifications",
-    imageSrc: "/5.svg",
+    imageSrc: "/assets/img/5.svg",
   },
   {
     id: 3,
     title: "Smart Prioritization",
     description:
       "AI-driven prioritization helps you focus on what matters most, based on customer sentiment and business impact",
-    imageSrc: "/6.svg",
+    imageSrc: "/assets/img/6.svg",
   },
   {
     id: 4,
     title: "Multi-Channel Integration",
     description:
       "Integrate seamlessly with your existing communication channels like Jira, Slack, Teams etc",
-    imageSrc: "/7.svg",
+    imageSrc: "/assets/img/7.svg",
   },
 ];
 
-export const SmartSolutionsSection = (): JSX.Element => {
+export const SmartSolutionsSection = () => {
 
   const [isEmailModalOpen, setIsEmailModalOpen] = useState(false);
 
