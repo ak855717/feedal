@@ -8,7 +8,7 @@ export function Cta() {
   return (
     <section id="banner-3" className="p-8 sm:pt-10">
       <div className="container mx-auto px-4 rounded-xl bg-gradient-to-r from-purple-500 to-blue-500">
-        <div className="relative overflow-hidden rounded-xl sm:rounded-none bg-cover bg-center bg-fixed bg-[url('./images/bg-03.jpg')]">
+        <div className="relative overflow-hidden rounded-xl sm:rounded-none">
           <div className="w-full h-full py-10 px-4 sm:py-12 sm:px-6">
             <div className="text-white text-center">
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold leading-snug font-Jakarta">
