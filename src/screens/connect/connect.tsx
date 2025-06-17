@@ -92,7 +92,7 @@ export const ConnectPage = () => {
                                     <h3 className="text-lg md:text-xl text-[#e63946]">
                                         <img
                                             className="w-6 h-6 mr-2.5 inline-block align-middle"
-                                            src="./assets/img/India.png"
+                                            src="/assets/img/India.png"
                                             alt="India Flag"
                                         />
                                         India

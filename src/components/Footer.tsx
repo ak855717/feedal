@@ -203,7 +203,7 @@ export const Footer = () => {
                   className="hover:opacity-80 transition-opacity duration-200"
                 >
                   <img
-                    src="./assets/img/linkedin.png"
+                    src="/assets/img/linkedin.png"
                     alt="LinkedIn"
                     className="w-6 h-6"
                   />
