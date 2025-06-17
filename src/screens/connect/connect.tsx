@@ -18,8 +18,10 @@ export const ConnectPage = () => {
         <>
             <div className="w-full p-4 md:p-8">
                 <MetaTags
-                    title="Connect with Feedal – Book a Demo & See It in Action"
-                    description="Ready to transform feedback into insights? Book a personalized demo with Feedal to see how AI-powered analysis and smart integrations can work for you."
+                    data={{
+                        title: "Connect with Feedal – Book a Demo & See It in Action",
+                        description: "Ready to transform feedback into insights? Book a personalized demo with Feedal to see how AI-powered analysis and smart integrations can work for you."
+                    }}
                 />
                 <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-8">
                     <div className="flex-1 min-w-[280px] p-4 md:p-5 pt-5 md:pt-5">
@@ -65,18 +67,18 @@ export const ConnectPage = () => {
                         <div className="bg-white rounded-lg shadow-lg p-4 md:p-6 flex-1 min-w-[280px] max-w-[500px] mb-4">
                             <div className="flex flex-col items-start gap-4 mb-4">
                                 <div className="flex items-start">
-                                    <MapPin className="w-6 h-6 mr-36 flex-shrink-0" />
+                                    <MapPin className="w-6 h-6 lg:mr-36 mr-24 flex-shrink-0" />
                                     <h3 className="text-lg md:text-xl text-[#e63946]">
                                         <img
                                             className="w-6 h-6 mr-2.5 inline-block align-middle"
-                                            src="assets/img/germany-flag.png"
+                                            src="/assets/img/germany-flag.png"
                                             alt="Germany Flag"
                                         />
                                         Germany
                                     </h3>
                                 </div>
                                 <div className="flex items-start">
-                                    <Phone className="w-6 h-6 mr-32 flex-shrink-0" />
+                                    <Phone className="w-6 h-6 lg:mr-32 mr-22 flex-shrink-0" />
                                     <h4 className="text-base md:text-lg">
                                         <a href="tel:+4915510302300" className="text-black hover:underline break-words">+49-15510302300</a>
                                     </h4>
@@ -86,18 +88,18 @@ export const ConnectPage = () => {
                         <div className="bg-white rounded-lg shadow-lg p-4 md:p-6 flex-1 min-w-[280px] max-w-[500px] mb-4">
                             <div className="flex flex-col items-start gap-4 mb-4">
                                 <div className="flex items-start">
-                                    <MapPin className="w-6 h-6 mr-36 flex-shrink-0" />
+                                    <MapPin className="w-6 h-6 lg:mr-36 mr-28 flex-shrink-0" />
                                     <h3 className="text-lg md:text-xl text-[#e63946]">
                                         <img
                                             className="w-6 h-6 mr-2.5 inline-block align-middle"
-                                            src="./India.png"
+                                            src="./assets/img/India.png"
                                             alt="India Flag"
                                         />
                                         India
                                     </h3>
                                 </div>
                                 <div className="flex items-start">
-                                    <Phone className="w-6 h-6 mr-28 flex-shrink-0" />
+                                    <Phone className="w-6 h-6 lg:mr-28 mr-24 flex-shrink-0" />
                                     <h4 className="text-base md:text-lg">
                                         <a href="tel:+917251863500" className="text-black hover:underline break-words">+91-7251863500</a>
                                     </h4>
