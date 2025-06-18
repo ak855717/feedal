@@ -11,7 +11,7 @@ const newsData = [
     page: "blog1A",
     type: "news",
     image:
-      "public/assets/img/blogs-Thumbnail/Brand Presence.png",
+      "/assets/img/blogs-Thumbnail/Brand Presence.png",
     date: "Feb 26, 2025",
     subtitle:
       "The Customer Feedback Handbook: How to Collect, Analyze, and Use Insights to Drive Growth",
@@ -27,7 +27,7 @@ const newsData = [
     page: "blog1B",
     type: "news",
     image:
-      "public/assets/img/blogs-Thumbnail/AI and Feedback.png",
+      "/assets/img/blogs-Thumbnail/AI and Feedback.png",
     date: "JAN 15, 2025",
     subtitle: "The Effect of AI on Customer Feedback: A New Paradigm for Companies",
     content:
@@ -44,7 +44,7 @@ const feedbackData = [
   {
     id: 1,
     page: "blog1",
-    image: "public/assets/img/blogs-Thumbnail/NPS Blog.png",
+    image: "/assets/img/blogs-Thumbnail/NPS Blog.png",
     title: "What is the Net Promoter Score (NPS)? How to Create, Calculate & Analyze",
     content:
       "Net Promoter Score (NPS) measures customer loyalty by asking how likely your customers are to recommend your brand. Learn how to calculate, analyze, and act on NPS to drive customer satisfaction and leverage customer sentiment analysis for deeper insights.",
@@ -57,7 +57,7 @@ const feedbackData = [
   {
     id: 2,
     page: "blog2",
-    image: "public/assets/img/blogs-Thumbnail/Customer Survey.png",
+    image: "/assets/img/blogs-Thumbnail/Customer Survey.png",
     title: "How to Get Customer Satisfaction Survey Insights",
     content:
       "Customer satisfaction surveys help businesses understand how happy customers are with their products and services. Tools like NPS, CSAT, CES, and milestone surveys reveal pain points and opportunities. By asking insightful questions and acting on feedback, companies can enhance experiences, foster loyalty, and expand their customer base.",
@@ -70,7 +70,7 @@ const feedbackData = [
   {
     id: 3,
     page: "blog3",
-    image: "public/assets/img/blogs-Thumbnail/Churn Rate Blog.png",
+    image: "/assets/img/blogs-Thumbnail/Churn Rate Blog.png",
     title: "How to Analyze Churn Rate and Improve It",
     content:
       "Understand why customers leave, not just how many. Analyzing churn helps uncover pain points, improve onboarding, and boost satisfaction. Use feedback, trends, and smart data to spot drop-offs and act early. Focus on customer success, adapt strategies, and keep engagement high to reduce churn and build lasting loyalty.",
@@ -83,7 +83,7 @@ const feedbackData = [
   {
     id: 4,
     page: "blog4",
-    image: "public/assets/img/blogs-Thumbnail/AI Churn _.png",
+    image: "/assets/img/blogs-Thumbnail/AI Churn _.png",
     title: "How AI Can Predict Customer Churn Before It Happens",
     content:
       "Discover how AI can analyze behavior, spot early warning signs, and predict customer churn before it happens—empowering you to take action and boost retention proactively using advanced sentiment analysis tools.",
@@ -96,7 +96,7 @@ const feedbackData = [
   {
     id: 5,
     page: "blog5",
-    image: "public/assets/img/blogs-Thumbnail/Customer Behavior.png",
+    image: "/assets/img/blogs-Thumbnail/Customer Behavior.png",
     title: "How to Understand Customer Behavior and Measure Satisfaction",
     content:
       "Signals from how users interact with your product show what they enjoy, where they face problems, and why they stop using it. These signals hold immense value in building better and more user-friendly experiences. Understanding these behaviors is crucial for measuring client satisfaction and improving overall customer experience measurement.",
@@ -109,7 +109,7 @@ const feedbackData = [
   {
     id: 6,
     page: "blog6",
-    image: "public/assets/img/blogs-Thumbnail/Questions to ask.png",
+    image: "/assets/img/blogs-Thumbnail/Questions to ask.png",
     title: "Questions to ask your users for an on-site survey",
     content:
       "Unlock valuable insights with these key questions during an on-site survey to enhance your user experience, improve your website, and drive conversions. Ask the right questions to understand and serve your users better!",
@@ -122,7 +122,7 @@ const feedbackData = [
   {
     id: 7,
     page: "blog7",
-    image: "public/assets/img/blogs-Thumbnail/Customer Survey.png",
+    image: "/assets/img/blogs-Thumbnail/Customer Survey.png",
     title: "How to Use Customer Surveys to Build a Powerful Brand Identity",
     content:
       "Use strategic surveys to bolster your brand identity! Learn about customer attitudes, tastes, and values, and then leverage this information to improve your brand and create more meaningful, authentic relationships with your audience.",
@@ -135,7 +135,7 @@ const feedbackData = [
   {
     id: 8,
     page: "blog8",
-    image: "public/assets/img/blogs-Thumbnail/Brand Presence.png",
+    image: "/assets/img/blogs-Thumbnail/Brand Presence.png",
     title: "How to Increase Your Reputation Online to Gain More Users and Customers",
     content:
       "Isn't reputation everything today? Learn how to increase your reputation to gain more audience to your site using surveys.",
@@ -148,7 +148,7 @@ const feedbackData = [
   {
     id: 9,
     page: "blog9",
-    image: "public/assets/img/blogs-Thumbnail/Feedback Game.png",
+    image: "/assets/img/blogs-Thumbnail/Feedback Game.png",
     title: "Feedback Gamification: Making Customer Feedback Fun & Engaging",
     content:
       "Make customer feedback a fun and engaging experience with gamification. Increase participation, uncover richer insights, and form stronger bonds—one engaging response at a time.",
@@ -161,7 +161,7 @@ const feedbackData = [
   {
     id: 10,
     page: "blog10",
-    image: "public/assets/img/blogs-Thumbnail/Voice and Video .png",
+    image: "/assets/img/blogs-Thumbnail/Voice and Video .png",
     title: "Voice and Video Feedback: The Future of Customer Insight",
     content:
       "Unleash customer insight with voice and video feedback—genuine, emotive, and real-time responses that extend beyond text. The future of feedback is human, powerful, and personal.",
@@ -174,7 +174,7 @@ const feedbackData = [
   {
     id: 11,
     page: "blog11",
-    image: "public/assets/img/blogs-Thumbnail/SaaS Products.png",
+    image: "/assets/img/blogs-Thumbnail/SaaS Products.png",
     title: "Why Your SaaS Product Needs Surveys (If You Want to Grow Smarter)",
     content:
       "To grow a SaaS product, feedback is as important as creating a new feature. Understand the correct sound of your customers.",
@@ -187,7 +187,7 @@ const feedbackData = [
   {
     id: 12,
     page: "blog12",
-    image: "public/assets/img/blogs-Thumbnail/How and when .png",
+    image: "/assets/img/blogs-Thumbnail/How and when .png",
     title: "How and When to Send Surveys (Without Driving Your Users Crazy)",
     content:
       "Want better customer feedback without annoying users? Send surveys at the right moments—like after a purchase or feature use. Keep them short, personal, and well-timed via email, in-app, or chat. Respect users' time, and close the loop by acting on feedback. Smart surveys = better experiences and growth.",
@@ -200,7 +200,7 @@ const feedbackData = [
   {
     id: 13,
     page: "blog13",
-    image: "public/assets/img/blogs-Thumbnail/Feedback Rest.png",
+    image: "/assets/img/blogs-Thumbnail/Feedback Rest.png",
     title: "Why Feedback Is Essential for Restaurants (And How It Can Make or Break Your Business)",
     content:
       "Restaurants operate on feedback. Understand your customer feedback regarding your food, experience, customer service, etc., and allow the voice of customers to enable you to expand your business.",
@@ -213,7 +213,7 @@ const feedbackData = [
   {
     id: 15,
     page: "blog15",
-    image: "public/assets/img/blogs-Thumbnail/Rating scale.png",
+    image: "/assets/img/blogs-Thumbnail/Rating scale.png",
     title: "TWhy 1–5 Rating Surveys Are Still the Best Feedback Tool You're Not Using Right",
     content:
       "1–5 rating surveys are a simple yet powerful way to get quick, honest feedback. Whether it's stars, emojis, or numbers, this format helps you understand how people feel—fast. Learn how to design better questions, choose the right channels, and turn simple ratings into smart business insights.",
@@ -226,7 +226,7 @@ const feedbackData = [
   {
     id: 16,
     page: "blog16",
-    image: "public/assets/img/blogs-Thumbnail/Fintech.png",
+    image: "/assets/img/blogs-Thumbnail/Fintech.png",
     title: "Enhancing User Experience in Fintech: Leveraging Feedback Mechanisms",
     content:
       "Fintech companies can improve user experience by collecting feedback at every stage—from onboarding and loan applications to customer support and new feature rollouts. Listening to users helps fix pain points, boost trust, and reduce churn. Smart use of surveys, AI, and analytics turns feedback into real improvements",
@@ -239,7 +239,7 @@ const feedbackData = [
   {
     id: 17,
     page: "blog17",
-    image: "public/assets/img/blogs-Thumbnail/Brand Trans.png",
+    image: "/assets/img/blogs-Thumbnail/Brand Trans.png",
     title: "Brand Transparency Isn't Optional Anymore — Here's How Feedal Helps You Deliver It",
     content:
       "Consumers crave honesty — not polished ads. Feedal helps brands earn trust by turning feedback into transparency. From retail to healthcare, Feedal enables two-way dialogue, showcases real stories, and drives change based on what customers actually say. It's not just feedback — it's the foundation of modern brand loyalty",
