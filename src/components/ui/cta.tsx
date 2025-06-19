@@ -21,7 +21,7 @@ export function Cta() {
                 // href="https://app.feedal.io/auth/register"
                 // target="_blank"
                 // rel="noopener noreferrer"
-                className="inline-block px-5 py-3 bg-black hover:bg-black/90 text-white text-sm sm:text-base rounded-lg font-bold transition-colors duration-200"
+                className="inline-block px-5 py-3 bg-black hover:bg-black/50 text-white text-sm sm:text-base rounded-lg font-bold transition-colors duration-200"
                 onClick={() => setIsEmailModalOpen(true)}>
                 Get Started - It's Free
               </button>

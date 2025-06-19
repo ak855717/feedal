@@ -84,13 +84,13 @@ const FeatureGrid = () => {
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <button
-                  className="px-6 py-3 rounded-lg font-medium bg-[#5046e3] text-white hover:bg-[#4038c7] transition-colors text-center"
+                  className="px-6 py-3 rounded-lg font-medium bg-[#5046e3] text-white hover:bg-blue-900 transition-colors text-center"
                   onClick={() => setIsEmailModalOpen(true)}>
                   Try for Free
                 </button>
                 <a
                   href="/connect"
-                  className="px-6 py-3 rounded-lg font-medium border border-[#282828] text-[#282828] hover:bg-gray-50 transition-colors text-center"
+                  className="px-6 py-3 rounded-lg font-medium border border-[#282828] hover:bg-gray-200 text-[#282828] hover:bg-gray-50 transition-colors text-center"
                 >
                   Book a Demo
                 </a>

@@ -33,7 +33,7 @@ export function Plan() {
       price: "Free",
       description: "For professionals getting started with smaller projects.",
       buttonText: "Get started - it's free",
-      buttonClass: "bg-[#5046e3] text-white hover:bg-blue-700",
+      buttonClass: "bg-[#5046e3] text-white hover:bg-blue-900",
       footnote: "*No Credit Card Required",
       features: [
         { text: "2 Survey Forms", disabled: false },
@@ -56,7 +56,7 @@ export function Plan() {
       price: _planData.starter[period]["usd"],
       description: "For StartUp and Small Enterprises growing rapidly",
       buttonText: "Start now",
-      buttonClass: "bg-[#5046e3] text-white hover:bg-blue-700",
+      buttonClass: "bg-[#5046e3] text-white hover:bg-blue-900",
       features: [
         { text: "All Basic Features and:", disabled: true },
         { text: "5 Survey Forms", disabled: false },
@@ -105,7 +105,7 @@ export function Plan() {
       price: "",
       description: "For growing teams that need more services and flexibility.",
       buttonText: "Upgrade your plan",
-      buttonClass: "bg-[#5046e3] text-white hover:bg-blue-700",
+      buttonClass: "bg-[#5046e3] text-white hover:bg-blue-900",
       features: [
         { text: "Unlimited Form Creation", disabled: false },
         { text: "Dynamic APIs", disabled: false },
@@ -177,7 +177,7 @@ export function Plan() {
                     )}
                   </div>
                 ) : plan.customPriceText ? (
-                  <a href="/connect" className="w-full bg-[#5046e3] hover:bg-gray-800 text-white font-bold mt-4 py-3 px-6 rounded-lg transition-colors">
+                  <a href="/connect" className="w-full bg-[#5046e3] hover:bg-blue-900 text-white font-bold mt-4 py-3 px-6 rounded-lg transition-colors">
                     Contact Us
                   </a>
                 ) : (

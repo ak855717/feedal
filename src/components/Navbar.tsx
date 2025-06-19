@@ -99,13 +99,13 @@ export const Navbar = () => {
         <div className="hidden md:flex items-center gap-4">
             <Button
               variant="outline"
-              className="h-12 border-[#282828] text-[#282828] font-medium w-full sm:w-auto"
+              className="h-12 border-[#282828] hover:bg-gray-200 text-[#282828] font-medium w-full sm:w-auto"
             asChild={true}>
               <a href="/connect">
               Book a Demo
               </a>
             </Button>
-          <Button className="bg-[#5046e3] text-white font-medium rounded-lg w-[120px] h-12"
+          <Button className="bg-[#5046e3] hover:bg-blue-900 text-white font-medium rounded-lg w-[120px] h-12"
           onClick={() => setIsEmailModalOpen(true)}>
             Start for Free
           </Button>
