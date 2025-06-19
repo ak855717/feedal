@@ -9,8 +9,10 @@ export default function Page() {
   return (
     <>
       <MetaTags
-        title=" Feedal Pricing – Flexible Plans for Every Team Size"
-        description="Discover transparent pricing for Feedal. Choose a plan that fits your needs—whether you're a startup or enterprise. All plans include AI insights and integrations."
+        data={{
+          title: " Feedal Pricing – Flexible Plans for Every Team Size",
+          description: "Discover transparent pricing for Feedal. Choose a plan that fits your needs—whether you're a startup or enterprise. All plans include AI insights and integrations."
+        }}
       />
       <Plan />
       {/* <PlanCompare /> */}

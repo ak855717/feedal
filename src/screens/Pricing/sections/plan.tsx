@@ -1,5 +1,5 @@
 import { pricingData } from "./data";
-import {type ChangeEvent, useCallback, useEffect, useState} from "react";
+import { type ChangeEvent, useCallback, useEffect, useState } from "react";
 import EmailSubmit from "../../../components/EmailSubmit";
 
 export function Plan() {
@@ -33,7 +33,8 @@ export function Plan() {
       price: "Free",
       description: "For professionals getting started with smaller projects.",
       buttonText: "Get started - it's free",
-      buttonClass: "bg-blue-600 text-white hover:bg-blue-700",
+      buttonClass: "bg-[#5046e3] text-white hover:bg-blue-700",
+      footnote: "*No Credit Card Required",
       features: [
         { text: "2 Survey Forms", disabled: false },
         { text: "Survey Questions storage", disabled: false },
@@ -55,9 +56,9 @@ export function Plan() {
       price: _planData.starter[period]["usd"],
       description: "For StartUp and Small Enterprises growing rapidly",
       buttonText: "Start now",
-      buttonClass: "bg-blue-600 text-white hover:bg-blue-700",
-      footnote: "*No Credit Card Required",
+      buttonClass: "bg-[#5046e3] text-white hover:bg-blue-700",
       features: [
+        { text: "All Basic Features and:", disabled: true },
         { text: "5 Survey Forms", disabled: false },
         { text: "Unlimited Questions", disabled: false },
         { text: "Increased Response Limit", disabled: false },
@@ -66,10 +67,9 @@ export function Plan() {
         { text: "Multiple Download Formats", disabled: false },
         { text: "Webhooks Integration", disabled: false },
         { text: "Custom Design Templates", disabled: false },
-        { text: "Real Time Alert", disabled: false },
       ],
       showPrice: true,
-      discounts: "$30",
+      discounts: { monthly: "$30", annual: "$15" },
       premium: false,
       periodPremium: false,
       descriptionPremium: false,
@@ -79,13 +79,12 @@ export function Plan() {
       id: "premium",
       title: "PREMIUM",
       price: _planData.premium[period]["usd"],
-      description: "For personal use or small teams with simple workflows.",
+      description: "For expanding companies that prioritize performance.",
       buttonText: "Start 14-day trial",
-      buttonClass: "bg-white text-blue-600 hover:bg-gray-800",
-      footnote: "*No Credit Card Required",
+      buttonClass: "bg-white text-[#5046e3] hover:bg-blue-800 hover:text-white",
       features: [
+        { text: "All Starter Features and:", disabled: true },
         { text: "20 Survey Forms", disabled: false },
-        { text: "Unlimited", disabled: false },
         { text: "Unlimited Response", disabled: false },
         { text: "Advance Analytics", disabled: false },
         { text: "AI-Generated Reports", disabled: false },
@@ -94,7 +93,7 @@ export function Plan() {
         { text: "Form Design Customization", disabled: false },
       ],
       showPrice: true,
-      discounts: "$99",
+      discounts: { monthly: "$99", annual: "$49" },
       premium: true,
       periodPremium: true,
       descriptionPremium: true,
@@ -106,7 +105,7 @@ export function Plan() {
       price: "",
       description: "For growing teams that need more services and flexibility.",
       buttonText: "Upgrade your plan",
-      buttonClass: "bg-blue-600 text-white hover:bg-blue-700",
+      buttonClass: "bg-[#5046e3] text-white hover:bg-blue-700",
       features: [
         { text: "Unlimited Form Creation", disabled: false },
         { text: "Dynamic APIs", disabled: false },
@@ -138,7 +137,7 @@ export function Plan() {
                   onChange={check}
                   className="sr-only"
                 />
-                <div className={`w-14 h-7 rounded-full transition-colors duration-300 ${isAnnual ? 'bg-blue-600' : 'bg-gray-300'
+                <div className={`w-14 h-7 rounded-full transition-colors duration-300 ${isAnnual ? 'bg-[#5046e3]' : 'bg-gray-300'
                   }`}>
                   <div className={`w-5 h-5 bg-white rounded-full absolute top-1 left-1 transition-transform duration-300 ${isAnnual ? 'transform translate-x-7' : ''
                     }`}></div>
@@ -153,34 +152,34 @@ export function Plan() {
           {pricingPlans.map((plan) => (
             <div
               key={plan.id}
-              className={`rounded-xl shadow-lg flex flex-col justify-between min-h-[600px] p-6 border-2 ${plan.premium ? 'bg-blue-600 text-white border-blue-700' : 'bg-white border-gray-200'
+              className={`rounded-xl shadow-lg flex flex-col justify-between min-h-[600px] p-6 border-2 ${plan.premium ? 'bg-[#5046e3] text-white border-[#5046e3]' : 'bg-white border-gray-200'
                 }`}
             >
               <div>
                 <h3 className="text-xl font-bold mb-2">{plan.title}</h3>
-                <p className={`mb-3 ${plan.descriptionPremium ? 'text-white' : 'text-gray-600'}`}>
+                <p className={`mb-5 ${plan.descriptionPremium ? 'text-white' : 'text-gray-600'}`}>
                   {plan.description}
                 </p>
                 {plan.showPrice ? (
                   <div className="relative">
-                    <p className="text-4xl font-bold mb-2">
+                    <p className="text-4xl font-bold mb-5">
                       {currencySymbol["usd"]}
                       {plan.price}
                       <span className={`text-sm font-normal ml-1 ${plan.periodPremium ? 'text-white' : 'text-gray-500'
                         }`}>
-                        / {period}
+                        / {period === "monthly" ? "monthly" : "monthly (billed annually)"}
                       </span>
                     </p>
-                    {plan.discounts && (
-                      <span className="absolute -top-2 left-36 text-sm bg-green-100 text-green-800 px-2 py-1 rounded-full line-through">
-                        {plan.discounts}
+                    {plan.discounts && plan.discounts[period] && (
+                      <span className="absolute -top-2 left-18 text-sm bg-green-100 text-green-800 px-2 py-1 rounded-full line-through">
+                        {plan.discounts[period]}
                       </span>
                     )}
                   </div>
                 ) : plan.customPriceText ? (
-                    <a href="/connect" className="w-full bg-gray-700 hover:bg-gray-800 text-white font-bold py-3 px-6 rounded-lg transition-colors">
-                      Contact Us
-                    </a>
+                  <a href="/connect" className="w-full bg-[#5046e3] hover:bg-gray-800 text-white font-bold mt-4 py-3 px-6 rounded-lg transition-colors">
+                    Contact Us
+                  </a>
                 ) : (
                   <p className="text-4xl font-bold mb-2">{plan.price}</p>
                 )}
@@ -188,7 +187,7 @@ export function Plan() {
                   {plan.features.map((f, i) => (
                     <li
                       key={i}
-                      className={`${f.disabled ? 'line-through text-gray-400' : ''
+                      className={`${f.disabled ? ' font-bold' : ''
                         }`}
                     >
                       {f.text}

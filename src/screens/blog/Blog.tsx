@@ -255,7 +255,7 @@ const feedbackData = [
 const NewsCard = ({ item }: { item: (typeof newsData)[0] }) => (
   <a href={"/blog/" + item.page} className="group bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:scale-105">
     <div className="relative">
-      <img src={item.image} alt={item.subtitle} className="w-full h-44 object-cover" />
+      <img src={item.image} alt={item.subtitle} className="w-full h-52 object-cover" />
     </div>
     <div className="p-6">
       <span className="text-gray-500 text-sm block mb-2">{item.date}</span>
@@ -269,7 +269,7 @@ const FeedbackCard = ({ item }: { item: (typeof feedbackData)[0] }) => (
   <div className="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:scale-105">
     <a href={"/blog/" + item.page} className="block">
       <div className="relative">
-        <img src={item.image} alt={item.title} className="w-full h-48 object-cover" />
+        <img src={item.image} alt={item.title} className="w-full h-52 object-cover" />
       </div>
       <div className="p-6">
         <h3 className="text-xl font-semibold mb-2 min-h-[117px]">{item.title}</h3>

@@ -12,7 +12,7 @@ export const pricingData = {
         usd: 15,
       },
       annual: {
-        usd: 150,
+        usd: 9,
       }
     },
     premium: {
@@ -21,7 +21,7 @@ export const pricingData = {
         
       },
       annual: {
-        usd: 490,
+        usd: 35,
       }
     },
     enterprise: {
