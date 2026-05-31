@@ -9,8 +9,8 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/react": "^4.3.0",
-    "@astrojs/sitemap": "^3.4.1",
+    "@astrojs/react": "^5.0.6",
+    "@astrojs/sitemap": "^3.7.3",
     "@calcom/embed-react": "^1.5.3",
     "@lucide/astro": "^0.515.0",
     "@radix-ui/react-accordion": "^1.2.11",
@@ -18,7 +18,7 @@
     "@tailwindcss/postcss": "^4.1.10",
     "@types/react": "^19.1.8",
     "@types/react-dom": "^19.1.6",
-    "astro": "^5.9.3",
+    "astro": "^6.4.2",
     "class-variance-authority": "^0.7.1",
     "lucide-react": "^0.515.0",
     "postcss": "^8.5.5",
